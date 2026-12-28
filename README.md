@@ -3,7 +3,7 @@
   <h1>X-Feed Cleaner</h1>
   <p><b>Keep focused, stay productive on X.</b><br/>A Chrome extension that strips distracting elements out of X.com (formerly Twitter) for a calmer, more intentional feed.</p>
   <p>
-    <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg"></a>
+    <a href="LICENSE"><img alt="License: GPL v3" src="https://img.shields.io/badge/License-GPLv3-blue.svg"></a>
     <img alt="Manifest V3" src="https://img.shields.io/badge/Manifest-V3-4285F4?logo=googlechrome&logoColor=white">
     <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-vanilla-F7DF1E?logo=javascript&logoColor=black">
     <img alt="Chrome Extension" src="https://img.shields.io/badge/Chrome-Extension-34A853?logo=googlechrome&logoColor=white">
@@ -55,8 +55,8 @@ style.css          # injected styles
 
 ## License
 
-Released under the [MIT License](LICENSE) © 2026 Olivier Lüthy. You're free to use, modify and distribute this
-software, including commercially, as long as the copyright notice and license are included.
+Released under the [GNU General Public License v3.0](LICENSE) © 2026 Olivier Lüthy. You're free to use, modify and distribute this
+software, including commercially, as long as any version you distribute is also licensed under the GPLv3 and comes with its source code.
 
 ## Author
 
